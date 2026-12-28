@@ -1,0 +1,29 @@
+:root {
+  --primary: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  padding: 16px 24px;
+  background: var(--primary);
+}
+
+nav a {
+  color: #fff;
+}
+
+.card {
+  max-width: 480px;
+  margin: 48px auto;
+  padding: 24px;
+  border-radius: 12px;
+  background: #fff;
+}
