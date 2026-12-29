@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const version = 'v3: GitHub webhook · Auto deploy on push'
+const version = 'v5: tắt webhook rồi push'
 const count = ref(0)
 </script>
 
