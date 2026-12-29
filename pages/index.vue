@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const version = 'v5: tắt webhook rồi push'
+const version = 'v6: bật webhook rồi push'
 const count = ref(0)
 </script>
 
