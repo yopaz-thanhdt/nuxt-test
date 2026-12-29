@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const version = 'v1'
+const version = 'v4'
 const count = ref(0)
 </script>
 
